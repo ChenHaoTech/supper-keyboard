@@ -1,3 +1,5 @@
+
+
 ### supper key
 
 # ; mode
@@ -75,7 +77,7 @@
   - b==>shift+光标下移五行
 - 单词跳转
   - u==>shift+单词前跳转
-  - o=>shit+单词后跳转
+  - o=>shift+单词后跳转
 
 ### capslock+win
 
